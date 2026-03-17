@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Counterfeit Detection",
+    "slug": "counterfeit-detection-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.counterfeit.detector",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to scan QR codes for product verification."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.counterfeit.detector",
+      "permissions": [
+        "CAMERA",
+        "android.permission.CAMERA",
+        "CAMERA",
+        "android.permission.CAMERA"
+      ]
+    },
+    "extra": {
+      "eas": {
+        "projectId": "4d15c18d-cd8d-455e-94e3-0329f434cf24"
+      }
+    },
+    "jsEngine": "hermes",
+    "experimental": {
+      "bridgeless": false
+    },
+    "newArchEnabled": true,
+    "runtimeVersion": "1.0.0",
+    "plugins": [
+      "expo-barcode-scanner"
+    ],
+    "owner": "krishna-nishant",
+    "updates": {
+      "url": "https://u.expo.dev/4d15c18d-cd8d-455e-94e3-0329f434cf24"
+    }
+  }
+}
